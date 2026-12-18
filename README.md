@@ -394,6 +394,7 @@ Community-maintained plugin marketplaces you can add to access additional plugin
 | Marketplace | Description | Install |
 |-------------|-------------|---------|
 | [ykdojo/claude-code-tips](https://github.com/ykdojo/claude-code-tips?tab=readme-ov-file#install-the-dx-plugin) | dx plugin: GitHub Actions analysis (`/gha`), conversation cloning (`/clone`, `/half-clone`), context handoffs (`/handoff`), Reddit fetching (`/reddit-fetch`) | `claude plugin marketplace add ykdojo/claude-code-tips` then `claude plugin install dx@ykdojo` |
+| [bklit/bklit-ui](https://github.com/bklit/bklit-ui) | bklit plugin: four skills for Bklit UI, open-source animated chart components for React and React Native installed from the `@bklit` shadcn registry. Install, compose and theme charts, style them from plain-language descriptions, migrate from Recharts, shadcn/ui charts or TanStack Charts, and name chart parts | `claude plugin marketplace add bklit/bklit-ui` then `claude plugin install bklit@bklit-ui` |
 
 
 ### Skills & Frameworks
